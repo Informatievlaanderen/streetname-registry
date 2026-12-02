@@ -1,3 +1,10 @@
+## [6.2.1](https://github.com/informatievlaanderen/streetname-registry/compare/v6.2.0...v6.2.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **oslo:** bump package common + add objectid ([b02e969](https://github.com/informatievlaanderen/streetname-registry/commit/b02e9692772cd0cc67c9ca14c3c4fc0fb79119e0))
+
 # [6.2.0](https://github.com/informatievlaanderen/streetname-registry/compare/v6.1.7...v6.2.0) (2026-11-19)
 
 
