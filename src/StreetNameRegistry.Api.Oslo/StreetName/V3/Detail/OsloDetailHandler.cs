@@ -87,6 +87,7 @@ namespace StreetNameRegistry.Api.Oslo.StreetName.V3.Detail
             var gemeente = new StraatnaamToegekendDoorGemeente
             {
                 Id = OsloNamespaces.Gemeente.ToPuri(nisCode),
+                ObjectId = nisCode,
                 Detail = new Uri(string.Format(gemeenteDetailUrl, nisCode)),
                 Gemeentenaam = new Gemeentenaam
                 {
