@@ -1,3 +1,10 @@
+## [6.3.2](https://github.com/informatievlaanderen/streetname-registry/compare/v6.3.1...v6.3.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **oslo:** example nullable ([94e5f6e](https://github.com/informatievlaanderen/streetname-registry/commit/94e5f6e35c655600bad95a2d0e669bd4a2d8a9c5))
+
 ## [6.3.1](https://github.com/informatievlaanderen/streetname-registry/compare/v6.3.0...v6.3.1) (2026-12-15)
 
 
